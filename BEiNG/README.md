@@ -1,38 +1,12 @@
-# BEiNG
+# BELN(G) — Experiencia de Net.Art Interactivo
 
-This template should help get you started developing with Vue 3 in Vite.
+Proyecto desarrollado para la asignatura de **Diseño Web** (Práctica 2) por **Maria Mateos Álvarez** y **Àngela Bernabeu Morales**.
 
-## Recommended IDE Setup
+## Descripción
+Obra de arte digital interactivo que invita al usuario a detenerse y tomar consciencia de su estado de ánimo mediante un recorrido lineal. A partir de la selección de un color, una palabra emocional y la franja horaria obtenida en tiempo real mediante API externa, el sistema genera una atmósfera cromática abstracta única.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+## Tecnologías utilizadas
+- **Vue 3 + Vite** y **Vue Router**
+- **Bootstrap 5** (componentes dinámicos, grid responsive y modal)
+- **GSAP** (animación fluida de formas orgánicas)
+- **TimeAPI** (API pública para detectar la franja horaria real)
